@@ -1,0 +1,85 @@
+<!--meta {"title": "Privacy policy", "desc": "What Smart Custom Fields reads from Jira, what it writes, what it stores, and what it never touches."} -->
+<section id="summary">
+  <h2>Summary</h2>
+  <p>Smart Custom Fields runs entirely on Atlassian's infrastructure. It has no servers of its own and makes no network call to anything outside Atlassian. We, Vudia, do not operate any system that receives your data, and we cannot see the data your site holds in the app. Field values are stored by Jira itself, like the values of Jira's own fields. The only thing the app keeps in its own storage is the values of Secure Text fields, scoped to your site.</p>
+</section>
+
+<section id="reads">
+  <h2>What it reads from Jira</h2>
+  <ul>
+    <li>The settings of the app's fields, to show and edit them.</li>
+    <li>Work items, their summaries, statuses, parents, subtasks and links, for the Work Item Picker and calculated fields.</li>
+    <li>Work item history (status changes, who made them and when), for Status Change Info.</li>
+    <li>Boards and the work items they show, for the Boards field.</li>
+    <li>Lists of fields, statuses, link types, groups, project roles and people, to fill in the settings screens.</li>
+    <li>Whether the current person is a Jira admin, to open the admin page.</li>
+  </ul>
+  <p>None of it is copied anywhere outside your site.</p>
+</section>
+
+<section id="writes">
+  <h2>What it writes to Jira</h2>
+  <ul>
+    <li>Field values that people enter, and the values of calculated fields. Jira stores them as it stores any custom field.</li>
+    <li>New options people add from a work item, saved into the field's settings.</li>
+    <li>Work item links added or removed by the Work Item Picker, when that is turned on.</li>
+    <li>The marker <em>🔒 Secured</em> in Secure Text fields.</li>
+    <li>Custom fields that a Jira admin creates, renames or deletes on the app's admin page.</li>
+  </ul>
+</section>
+
+<section id="stores">
+  <h2>What it stores</h2>
+  <p>In Atlassian's Forge storage, scoped to your site: the values of Secure Text fields, each keyed by field and work item. Nothing else.</p>
+  <div class="not-list">
+    <span class="not-pill">passwords</span>
+    <span class="not-pill">API tokens</span>
+    <span class="not-pill">payment details</span>
+    <span class="not-pill">copies of work items</span>
+  </div>
+</section>
+
+<section id="personal-data">
+  <h2>Personal data</h2>
+  <p>The app itself stores no personal data beyond what people type into a Secure Text field. Two kinds of personal data end up in Jira, where Jira keeps them like its own data:</p>
+  <ul>
+    <li>Status Change Info stores the Atlassian account ID and display name of the person who moved the work item, with the date.</li>
+    <li>Secure Text access rules list the account IDs of the people they name, in the field's settings.</li>
+  </ul>
+  <p>Status Change Info is worked out again from the work item's history each time the field is shown, so the stored name follows the person's current Atlassian profile.</p>
+</section>
+
+<section id="retention">
+  <h2>Retention and deletion</h2>
+  <p>Field values in Jira follow Jira's own rules: they go with the work item, and a deleted field stays in Jira's trash for 60 days. Secure Text values stay in the app's storage until someone clears them or the app is uninstalled. Removal of storage after uninstall follows Atlassian's Forge retention policy.</p>
+</section>
+
+<section id="location">
+  <h2>Where data is stored</h2>
+  <p>Inside Atlassian's own platform, in the same data residency as the rest of your Jira site. The app declares no permission to reach any external service.</p>
+</section>
+
+<section id="logs">
+  <h2>Logs</h2>
+  <p>The app writes a diagnostic log line only when something fails unexpectedly. Log lines contain no field values.</p>
+</section>
+
+<section id="tracking">
+  <h2>Analytics and tracking</h2>
+  <p>None. The app contains no analytics, no tracking pixels, no advertising and no third-party scripts.</p>
+</section>
+
+<section id="rights">
+  <h2>Your rights</h2>
+  <p>Because we hold no copy of your data, requests to access, correct or delete it are handled inside Jira by your site admins. If you have a question this page doesn't answer, contact us below.</p>
+</section>
+
+<section id="changes">
+  <h2>Changes to this policy</h2>
+  <p>If what the app reads, writes or stores changes, this page changes with it.</p>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a></p>
+</section>

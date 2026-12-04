@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lists and choices · Smart Custom Fields documentation</title>
+<meta name="description" content="Field types for picking from a list: Colored Select, Colored Labels, Multi-level Select, Table Select, Country, Time Zone and Emoji.">
+<link rel="canonical" href="https://fields.vudia.site/lists.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HLG2699H0J');
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-144.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"><img src="assets/icon.svg" width="30" height="30" alt="" aria-hidden="true"></div>
+      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+    </a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
+      <div class="search-results" id="results" hidden></div>
+    </div>
+    <details class="nav-wrap" open>
+      <summary>Menu</summary>
+      <nav class="toc" aria-label="Documentation">
+        <span class="toc-group-label">Start</span>
+        <a href="index.html">Overview</a>
+        <a href="quick-start.html">Quick start</a>
+        <a href="manage-fields.html">Managing fields</a>
+        <span class="toc-group-label">Field types</span>
+        <a href="lists.html" aria-current="page">Lists and choices</a>
+        <a href="status-scores.html">Status and scores</a>
+        <a href="numbers-time.html">Numbers and time</a>
+        <a href="text.html">Text and secure text</a>
+        <a href="work-items.html">Work Item Picker</a>
+        <a href="calculated.html">Calculated fields</a>
+        <span class="toc-group-label">Reference</span>
+        <a href="search.html">Search and JQL</a>
+        <a href="limits.html">Limits and behaviour</a>
+        <a href="permissions.html">Permissions and access</a>
+        <span class="toc-group-label">Help</span>
+        <a href="faq.html">FAQ and support</a>
+        <a href="changelog.html">What&#x27;s new</a>
+        <span class="toc-group-label">Policies</span>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="security.html">Security policy</a>
+      </nav>
+    </details>
+    <div class="meta-card">
+      <div class="meta-row"><span class="meta-label">Platform</span><div class="meta-value">Atlassian Forge · Jira Cloud</div></div>
+      <div class="meta-row"><span class="meta-label">Support</span><div class="meta-value"><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Support portal</a></div></div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <div class="crumb"><a href="index.html">Docs</a> / Field types</div>
+    <h1>Lists and choices</h1>
+    <p class="subtitle">Field types for picking from a list: Colored Select, Colored Labels, Multi-level Select, Table Select, Country, Time Zone and Emoji.</p>
+    <h2 id="colored-select">Colored Select<a class="h-anchor" href="#colored-select" aria-label="Link to this section">#</a></h2>
+    <p>People pick one option, and each option shows in its own color.</p>
+    <ul>
+      <li><strong>Options</strong>: add, rename, recolor and reorder them.</li>
+      <li><strong>Let people add new options from the work item</strong>: when it's on, someone who types an option that doesn't exist can add it right there. Customers on the portal can never add options.</li>
+    </ul>
+
+    <h2 id="colored-labels">Colored Labels<a class="h-anchor" href="#colored-labels" aria-label="Link to this section">#</a></h2>
+    <p>Like Colored Select, but people can pick several labels. The settings are the same.</p>
+
+    <h2 id="multi-level-select">Multi-level Select<a class="h-anchor" href="#multi-level-select" aria-label="Link to this section">#</a></h2>
+    <p>A cascading list with as many levels as you need, such as Region › Country › City. Jira's own cascading select stops at two levels.</p>
+    <ul>
+      <li><strong>Options</strong>: one option per line. Indent with two spaces to put an option under the one above it.</li>
+      <li><strong>Level names</strong>: shown as hints in each list, for example <em>Region, Country, City</em>.</li>
+      <li><strong>Allow more than one choice</strong>: people can add several paths, such as Europe › France › Paris and America › USA › New York.</li>
+    </ul>
+    <div class="example"><strong>Options</strong><pre>Europe
+      Germany
+        Berlin
+        Munich
+      France
+        Paris
+    America
+      USA
+        New York</pre></div>
+
+    <h2 id="table-select">Table Select<a class="h-anchor" href="#table-select" aria-label="Link to this section">#</a></h2>
+    <p>People pick rows from a table that you define, such as products with a code, a name and a price. The work item shows the whole row, not only one value.</p>
+    <ul>
+      <li><strong>Table (CSV)</strong>: paste from a spreadsheet or a CSV file. The first line holds the column names. Commas and semicolons both work.</li>
+      <li><strong>Column that identifies a row</strong>: usually a code or an ID.</li>
+      <li><strong>Columns shown in search and exports</strong>: what the field's text value is made of.</li>
+      <li><strong>Allow more than one row</strong>.</li>
+    </ul>
+    <p>Add a column named <code>Color</code> with values such as red, green, blue, yellow or purple to tint each row. The Color column itself isn't shown.</p>
+
+    <h2 id="country">Country<a class="h-anchor" href="#country" aria-label="Link to this section">#</a></h2>
+    <p>A list of countries with flags. The value is the country's English name, so <code>Country = Germany</code> works in JQL.</p>
+
+    <h2 id="time-zone">Time Zone<a class="h-anchor" href="#time-zone" aria-label="Link to this section">#</a></h2>
+    <p>People pick a time zone, and the work item shows the current local time there. Useful for customers, offices or on-call people in other regions.</p>
+
+    <h2 id="emoji">Emoji<a class="h-anchor" href="#emoji" aria-label="Link to this section">#</a></h2>
+    <p>People pick one emoji from a list you choose, for mood, sentiment or quick visual tags. In the settings, list the emoji separated by spaces.</p>
+    <div class="pagenav"><a class="prev" href="manage-fields.html"><small>Previous</small>Managing fields</a><a class="next" href="status-scores.html"><small>Next</small>Status and scores</a></div>
+    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>.</div>
+  </main>
+
+  <nav class="toc-right" aria-label="On this page">
+    <p>On this page</p>
+    <a href="#colored-select">Colored Select</a>
+    <a href="#colored-labels">Colored Labels</a>
+    <a href="#multi-level-select">Multi-level Select</a>
+    <a href="#table-select">Table Select</a>
+    <a href="#country">Country</a>
+    <a href="#time-zone">Time Zone</a>
+    <a href="#emoji">Emoji</a>
+  </nav>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

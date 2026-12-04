@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAQ and support · Smart Custom Fields documentation</title>
+<meta name="description" content="Answers to common questions, and how to reach us.">
+<link rel="canonical" href="https://fields.vudia.site/faq.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HLG2699H0J');
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-144.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"><img src="assets/icon.svg" width="30" height="30" alt="" aria-hidden="true"></div>
+      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+    </a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
+      <div class="search-results" id="results" hidden></div>
+    </div>
+    <details class="nav-wrap" open>
+      <summary>Menu</summary>
+      <nav class="toc" aria-label="Documentation">
+        <span class="toc-group-label">Start</span>
+        <a href="index.html">Overview</a>
+        <a href="quick-start.html">Quick start</a>
+        <a href="manage-fields.html">Managing fields</a>
+        <span class="toc-group-label">Field types</span>
+        <a href="lists.html">Lists and choices</a>
+        <a href="status-scores.html">Status and scores</a>
+        <a href="numbers-time.html">Numbers and time</a>
+        <a href="text.html">Text and secure text</a>
+        <a href="work-items.html">Work Item Picker</a>
+        <a href="calculated.html">Calculated fields</a>
+        <span class="toc-group-label">Reference</span>
+        <a href="search.html">Search and JQL</a>
+        <a href="limits.html">Limits and behaviour</a>
+        <a href="permissions.html">Permissions and access</a>
+        <span class="toc-group-label">Help</span>
+        <a href="faq.html" aria-current="page">FAQ and support</a>
+        <a href="changelog.html">What&#x27;s new</a>
+        <span class="toc-group-label">Policies</span>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="security.html">Security policy</a>
+      </nav>
+    </details>
+    <div class="meta-card">
+      <div class="meta-row"><span class="meta-label">Platform</span><div class="meta-value">Atlassian Forge · Jira Cloud</div></div>
+      <div class="meta-row"><span class="meta-label">Support</span><div class="meta-value"><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Support portal</a></div></div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <div class="crumb"><a href="index.html">Docs</a> / Help</div>
+    <h1>FAQ and support</h1>
+    <p class="subtitle">Answers to common questions, and how to reach us.</p>
+    <dl class="faq">
+      <dt>Do the fields work in team-managed spaces?</dt>
+      <dd>No. Jira lets apps add custom field types to company-managed spaces only. See <a href="limits.html#team-managed-spaces">Limits</a>.</dd>
+
+      <dt>I added a field but don't see it on the work item.</dt>
+      <dd>Check that it is on the screen of that space and work type (the <strong>Screens</strong> link on the app's admin page), and that its context covers the space. Jira may also keep empty fields in a collapsed section of the issue view, such as <em>More fields</em>.</dd>
+
+      <dt>The work item says "This field isn't set up yet."</dt>
+      <dd>The field needs settings before it can show anything, for example options for a Multi-level Select or a status for Status Change Info. Follow the <strong>Set it up</strong> link, or ask a Jira admin.</dd>
+
+      <dt>Why doesn't a sum change straight away in search results?</dt>
+      <dd>Calculated fields are worked out when the work item is shown, and search uses the last worked-out value. Open the work item to refresh it. See <a href="limits.html#calculated-fields">Limits</a>.</dd>
+
+      <dt>Can I search by a Secure Text value?</dt>
+      <dd>No. The value is not stored in Jira, so search, exports and the REST API never see it. That keeps it hidden from people without access.</dd>
+
+      <dt>Can I use the fields on the customer portal?</dt>
+      <dd>Yes. Add them to the request type, as with any field. Customers can't add new options to colored lists.</dd>
+
+      <dt>What happens to my data if I uninstall the app?</dt>
+      <dd>The fields and their values stay in Jira, but they can no longer be shown or edited. Secure Text values live in the app's storage, which Atlassian removes after uninstall under its own retention policy. Copy anything you need first.</dd>
+    </dl>
+
+    <h2 id="support">Support<a class="h-anchor" href="#support" aria-label="Link to this section">#</a></h2>
+    <p>Ask a question, report a problem or suggest an improvement on the <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>. The <strong>Support</strong> and <strong>Suggest an improvement</strong> links at the bottom of the app's admin page lead there too.</p>
+    <div class="pagenav"><a class="prev" href="permissions.html"><small>Previous</small>Permissions and access</a><a class="next" href="changelog.html"><small>Next</small>What&#x27;s new</a></div>
+    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>.</div>
+  </main>
+
+  <nav class="toc-right" aria-label="On this page">
+
+  </nav>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

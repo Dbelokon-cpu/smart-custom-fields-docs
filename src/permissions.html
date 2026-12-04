@@ -1,0 +1,29 @@
+<!--meta {"title": "Permissions and access", "desc": "Who can create fields, who can fill them in, and what the app does with its own permissions."} -->
+<h2>Who can do what</h2>
+<div class="tablewrap"><table>
+<tr><th>Action</th><th>Who</th></tr>
+<tr><td>Create, rename, delete fields; open the app's admin page</td><td>Jira admins</td></tr>
+<tr><td>Change a field's settings</td><td>Jira admins, in Jira's field configuration</td></tr>
+<tr><td>Fill in a field</td><td>Anyone who can edit the work item, as with Jira's own fields</td></tr>
+<tr><td>See or change a Secure Text value</td><td>The people in its access rules, and Jira admins unless that is turned off</td></tr>
+<tr><td>Add a new option from the work item</td><td>Licensed Jira users, if the field allows it. Never portal customers</td></tr>
+</table></div>
+
+<h2>What runs as the person and what runs as the app</h2>
+<p>Everything people do on screen runs with their own Jira permissions: searching for work items to pick, adding and removing links, creating and renaming fields. Nobody can reach a work item through the app that they couldn't open in Jira.</p>
+<p>A few things run as the app, because Jira calls them without a person:</p>
+<ul>
+  <li><strong>Calculated fields</strong> read the related work items, their parents, history and boards. A sum or progress therefore counts all related work items, including ones the viewer can't open, the same way Jira's own sums in an epic do. Only the total is shown, not the items.</li>
+  <li><strong>Secure Text</strong> checks the access rules, reads and saves the value, and sets the <em>🔒 Secured</em> marker.</li>
+  <li><strong>Adding an option</strong> from the work item saves the new option into the field's settings.</li>
+</ul>
+
+<h2>The app's Jira permissions</h2>
+<div class="scope-list">
+  <div class="scope-item"><code>read:jira-work</code><span>read work items, fields, statuses and links for pickers and calculated fields</span></div>
+  <div class="scope-item"><code>write:jira-work</code><span>add and remove work item links for the Work Item Picker, set the Secure Text marker</span></div>
+  <div class="scope-item"><code>read:jira-user</code><span>show people's names and pick people for Secure Text access rules</span></div>
+  <div class="scope-item"><code>manage:jira-configuration</code><span>read field settings for work items, save new options, create and manage the app's fields</span></div>
+  <div class="scope-item"><code>read:board-scope:jira-software</code>, <code>read:sprint:jira-software</code>, <code>read:project:jira</code>, <code>read:issue-details:jira</code>, <code>read:jql:jira</code><span>find the boards that show a work item</span></div>
+  <div class="scope-item"><code>storage:app</code><span>keep Secure Text values in the app's own storage</span></div>
+</div>

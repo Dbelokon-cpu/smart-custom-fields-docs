@@ -1,0 +1,46 @@
+<!--meta {"title": "Lists and choices", "desc": "Field types for picking from a list: Colored Select, Colored Labels, Multi-level Select, Table Select, Country, Time Zone and Emoji."} -->
+<h2>Colored Select</h2>
+<p>People pick one option, and each option shows in its own color.</p>
+<ul>
+  <li><strong>Options</strong>: add, rename, recolor and reorder them.</li>
+  <li><strong>Let people add new options from the work item</strong>: when it's on, someone who types an option that doesn't exist can add it right there. Customers on the portal can never add options.</li>
+</ul>
+
+<h2>Colored Labels</h2>
+<p>Like Colored Select, but people can pick several labels. The settings are the same.</p>
+
+<h2>Multi-level Select</h2>
+<p>A cascading list with as many levels as you need, such as Region › Country › City. Jira's own cascading select stops at two levels.</p>
+<ul>
+  <li><strong>Options</strong>: one option per line. Indent with two spaces to put an option under the one above it.</li>
+  <li><strong>Level names</strong>: shown as hints in each list, for example <em>Region, Country, City</em>.</li>
+  <li><strong>Allow more than one choice</strong>: people can add several paths, such as Europe › France › Paris and America › USA › New York.</li>
+</ul>
+<div class="example"><strong>Options</strong><pre>Europe
+  Germany
+    Berlin
+    Munich
+  France
+    Paris
+America
+  USA
+    New York</pre></div>
+
+<h2>Table Select</h2>
+<p>People pick rows from a table that you define, such as products with a code, a name and a price. The work item shows the whole row, not only one value.</p>
+<ul>
+  <li><strong>Table (CSV)</strong>: paste from a spreadsheet or a CSV file. The first line holds the column names. Commas and semicolons both work.</li>
+  <li><strong>Column that identifies a row</strong>: usually a code or an ID.</li>
+  <li><strong>Columns shown in search and exports</strong>: what the field's text value is made of.</li>
+  <li><strong>Allow more than one row</strong>.</li>
+</ul>
+<p>Add a column named <code>Color</code> with values such as red, green, blue, yellow or purple to tint each row. The Color column itself isn't shown.</p>
+
+<h2>Country</h2>
+<p>A list of countries with flags. The value is the country's English name, so <code>Country = Germany</code> works in JQL.</p>
+
+<h2>Time Zone</h2>
+<p>People pick a time zone, and the work item shows the current local time there. Useful for customers, offices or on-call people in other regions.</p>
+
+<h2>Emoji</h2>
+<p>People pick one emoji from a list you choose, for mood, sentiment or quick visual tags. In the settings, list the emoji separated by spaces.</p>

@@ -1,0 +1,15 @@
+<!--meta {"title": "Work Item Picker", "desc": "Lets people pick one or more work items, limited by a JQL filter, and can keep Jira links in step with the picked items."} -->
+<p>The Work Item Picker shows each picked item with its key, summary and status, and links to it. Unlike Jira's own links, the field has a name of its own, such as <em>Duplicates</em>, <em>Customer request</em> or <em>Replaces</em>, and can only offer the items you allow.</p>
+
+<h2>Settings</h2>
+<ul>
+  <li><strong>Only offer work items that match this JQL</strong>: for example <code>project = SUP AND type = Bug</code>. Leave it empty to offer all work items the person can see.</li>
+  <li><strong>Allow more than one work item</strong>.</li>
+  <li><strong>Also add Jira links</strong>: pick a link type and a direction. Picking a work item then adds this link, and removing it deletes the link, so the <em>Linked work items</em> section stays in step.</li>
+</ul>
+
+<h2>Searching</h2>
+<p>The field stores work item keys, so <code>"Customer request" = SUP-42</code> finds every work item that picked SUP-42.</p>
+
+<h2>Links from the Create dialog</h2>
+<p>When items are picked in the Create dialog or through the REST API, the links are added the first time the new work item is opened.</p>

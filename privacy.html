@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · Smart Custom Fields documentation</title>
+<meta name="description" content="What Smart Custom Fields reads from Jira, what it writes, what it stores, and what it never touches.">
+<link rel="canonical" href="https://fields.vudia.site/privacy.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HLG2699H0J');
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-144.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"><img src="assets/icon.svg" width="30" height="30" alt="" aria-hidden="true"></div>
+      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+    </a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
+      <div class="search-results" id="results" hidden></div>
+    </div>
+    <details class="nav-wrap" open>
+      <summary>Menu</summary>
+      <nav class="toc" aria-label="Documentation">
+        <span class="toc-group-label">Start</span>
+        <a href="index.html">Overview</a>
+        <a href="quick-start.html">Quick start</a>
+        <a href="manage-fields.html">Managing fields</a>
+        <span class="toc-group-label">Field types</span>
+        <a href="lists.html">Lists and choices</a>
+        <a href="status-scores.html">Status and scores</a>
+        <a href="numbers-time.html">Numbers and time</a>
+        <a href="text.html">Text and secure text</a>
+        <a href="work-items.html">Work Item Picker</a>
+        <a href="calculated.html">Calculated fields</a>
+        <span class="toc-group-label">Reference</span>
+        <a href="search.html">Search and JQL</a>
+        <a href="limits.html">Limits and behaviour</a>
+        <a href="permissions.html">Permissions and access</a>
+        <span class="toc-group-label">Help</span>
+        <a href="faq.html">FAQ and support</a>
+        <a href="changelog.html">What&#x27;s new</a>
+        <span class="toc-group-label">Policies</span>
+        <a href="privacy.html" aria-current="page">Privacy policy</a>
+        <a href="security.html">Security policy</a>
+      </nav>
+    </details>
+    <div class="meta-card">
+      <div class="meta-row"><span class="meta-label">Platform</span><div class="meta-value">Atlassian Forge · Jira Cloud</div></div>
+      <div class="meta-row"><span class="meta-label">Support</span><div class="meta-value"><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Support portal</a></div></div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <div class="crumb"><a href="index.html">Docs</a> / Policies</div>
+    <h1>Privacy policy</h1>
+    <p class="subtitle">What Smart Custom Fields reads from Jira, what it writes, what it stores, and what it never touches.</p>
+    <section id="summary">
+      <h2 id="summary-2">Summary<a class="h-anchor" href="#summary-2" aria-label="Link to this section">#</a></h2>
+      <p>Smart Custom Fields runs entirely on Atlassian's infrastructure. It has no servers of its own and makes no network call to anything outside Atlassian. We, Vudia, do not operate any system that receives your data, and we cannot see the data your site holds in the app. Field values are stored by Jira itself, like the values of Jira's own fields. The only thing the app keeps in its own storage is the values of Secure Text fields, scoped to your site.</p>
+    </section>
+
+    <section id="reads">
+      <h2 id="what-it-reads-from-jira">What it reads from Jira<a class="h-anchor" href="#what-it-reads-from-jira" aria-label="Link to this section">#</a></h2>
+      <ul>
+        <li>The settings of the app's fields, to show and edit them.</li>
+        <li>Work items, their summaries, statuses, parents, subtasks and links, for the Work Item Picker and calculated fields.</li>
+        <li>Work item history (status changes, who made them and when), for Status Change Info.</li>
+        <li>Boards and the work items they show, for the Boards field.</li>
+        <li>Lists of fields, statuses, link types, groups, project roles and people, to fill in the settings screens.</li>
+        <li>Whether the current person is a Jira admin, to open the admin page.</li>
+      </ul>
+      <p>None of it is copied anywhere outside your site.</p>
+    </section>
+
+    <section id="writes">
+      <h2 id="what-it-writes-to-jira">What it writes to Jira<a class="h-anchor" href="#what-it-writes-to-jira" aria-label="Link to this section">#</a></h2>
+      <ul>
+        <li>Field values that people enter, and the values of calculated fields. Jira stores them as it stores any custom field.</li>
+        <li>New options people add from a work item, saved into the field's settings.</li>
+        <li>Work item links added or removed by the Work Item Picker, when that is turned on.</li>
+        <li>The marker <em>🔒 Secured</em> in Secure Text fields.</li>
+        <li>Custom fields that a Jira admin creates, renames or deletes on the app's admin page.</li>
+      </ul>
+    </section>
+
+    <section id="stores">
+      <h2 id="what-it-stores">What it stores<a class="h-anchor" href="#what-it-stores" aria-label="Link to this section">#</a></h2>
+      <p>In Atlassian's Forge storage, scoped to your site: the values of Secure Text fields, each keyed by field and work item. Nothing else.</p>
+      <div class="not-list">
+        <span class="not-pill">passwords</span>
+        <span class="not-pill">API tokens</span>
+        <span class="not-pill">payment details</span>
+        <span class="not-pill">copies of work items</span>
+      </div>
+    </section>
+
+    <section id="personal-data">
+      <h2 id="personal-data-2">Personal data<a class="h-anchor" href="#personal-data-2" aria-label="Link to this section">#</a></h2>
+      <p>The app itself stores no personal data beyond what people type into a Secure Text field. Two kinds of personal data end up in Jira, where Jira keeps them like its own data:</p>
+      <ul>
+        <li>Status Change Info stores the Atlassian account ID and display name of the person who moved the work item, with the date.</li>
+        <li>Secure Text access rules list the account IDs of the people they name, in the field's settings.</li>
+      </ul>
+      <p>Status Change Info is worked out again from the work item's history each time the field is shown, so the stored name follows the person's current Atlassian profile.</p>
+    </section>
+
+    <section id="retention">
+      <h2 id="retention-and-deletion">Retention and deletion<a class="h-anchor" href="#retention-and-deletion" aria-label="Link to this section">#</a></h2>
+      <p>Field values in Jira follow Jira's own rules: they go with the work item, and a deleted field stays in Jira's trash for 60 days. Secure Text values stay in the app's storage until someone clears them or the app is uninstalled. Removal of storage after uninstall follows Atlassian's Forge retention policy.</p>
+    </section>
+
+    <section id="location">
+      <h2 id="where-data-is-stored">Where data is stored<a class="h-anchor" href="#where-data-is-stored" aria-label="Link to this section">#</a></h2>
+      <p>Inside Atlassian's own platform, in the same data residency as the rest of your Jira site. The app declares no permission to reach any external service.</p>
+    </section>
+
+    <section id="logs">
+      <h2 id="logs-2">Logs<a class="h-anchor" href="#logs-2" aria-label="Link to this section">#</a></h2>
+      <p>The app writes a diagnostic log line only when something fails unexpectedly. Log lines contain no field values.</p>
+    </section>
+
+    <section id="tracking">
+      <h2 id="analytics-and-tracking">Analytics and tracking<a class="h-anchor" href="#analytics-and-tracking" aria-label="Link to this section">#</a></h2>
+      <p>None. The app contains no analytics, no tracking pixels, no advertising and no third-party scripts.</p>
+    </section>
+
+    <section id="rights">
+      <h2 id="your-rights">Your rights<a class="h-anchor" href="#your-rights" aria-label="Link to this section">#</a></h2>
+      <p>Because we hold no copy of your data, requests to access, correct or delete it are handled inside Jira by your site admins. If you have a question this page doesn't answer, contact us below.</p>
+    </section>
+
+    <section id="changes">
+      <h2 id="changes-to-this-policy">Changes to this policy<a class="h-anchor" href="#changes-to-this-policy" aria-label="Link to this section">#</a></h2>
+      <p>If what the app reads, writes or stores changes, this page changes with it.</p>
+    </section>
+
+    <section id="contact">
+      <h2 id="contact-2">Contact<a class="h-anchor" href="#contact-2" aria-label="Link to this section">#</a></h2>
+      <p><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a></p>
+    </section>
+    <div class="pagenav"><a class="prev" href="changelog.html"><small>Previous</small>What&#x27;s new</a><a class="next" href="security.html"><small>Next</small>Security policy</a></div>
+    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>.</div>
+  </main>
+
+  <nav class="toc-right" aria-label="On this page">
+    <p>On this page</p>
+    <a href="#summary-2">Summary</a>
+    <a href="#what-it-reads-from-jira">What it reads from Jira</a>
+    <a href="#what-it-writes-to-jira">What it writes to Jira</a>
+    <a href="#what-it-stores">What it stores</a>
+    <a href="#personal-data-2">Personal data</a>
+    <a href="#retention-and-deletion">Retention and deletion</a>
+    <a href="#where-data-is-stored">Where data is stored</a>
+    <a href="#logs-2">Logs</a>
+    <a href="#analytics-and-tracking">Analytics and tracking</a>
+    <a href="#your-rights">Your rights</a>
+    <a href="#changes-to-this-policy">Changes to this policy</a>
+    <a href="#contact-2">Contact</a>
+  </nav>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!--meta {"title": "Text and secure text", "desc": "Validated Text checks a value against a format before it is saved. Secure Text keeps a value that only chosen people can see or change."} -->
+<h2>Validated Text</h2>
+<p>Text that must match a format before Jira saves it. If it doesn't match, the person sees your error message and can fix the value.</p>
+<ul>
+  <li><strong>Format</strong>: email address, phone number, web address, digits only, IP address, or a custom pattern.</li>
+  <li><strong>Pattern (regular expression)</strong>, for a custom format. For example <code>^[A-Z]{2}-\d{4}$</code> accepts codes like AB-1234.</li>
+  <li><strong>Error message</strong>: what people see when the value doesn't match.</li>
+</ul>
+
+<h2 id="secure-text">Secure Text</h2>
+<p>A text, number or date that only chosen people can see or change, such as a salary band, a contract value or an access code.</p>
+<p>The value is kept in the app's own storage, not in Jira. Jira holds only the marker <em>🔒 Secured</em>, so the value never shows in search, filters, exports, the REST API or notifications. People without access see only a lock.</p>
+<h3>Settings</h3>
+<ul>
+  <li><strong>Kind of value</strong>: text, number or date.</li>
+  <li><strong>Who can see it</strong>: any mix of groups, project roles in the work item's space, named people, the reporter and the assignee. Leave everything empty to let anyone who can open the work item see it.</li>
+  <li><strong>Who can change it</strong>: the same choices. Leave everything empty to use the same people as above.</li>
+  <li><strong>Jira admins can always see and change it</strong>: on by default.</li>
+</ul>
+<h3>Filling it in</h3>
+<p>People with access click <strong>Add</strong> or <strong>Edit</strong> in the field on the work item. The field can't be filled in from the Create dialog or through the REST API, because anything sent there would pass through Jira and be stored in plain text.</p>
+<p>Access is checked on the server every time the value is read or saved, using the settings stored in Jira, not anything the browser sends.</p>

@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Permissions and access · Smart Custom Fields documentation</title>
+<meta name="description" content="Who can create fields, who can fill them in, and what the app does with its own permissions.">
+<link rel="canonical" href="https://fields.vudia.site/permissions.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HLG2699H0J');
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-144.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"><img src="assets/icon.svg" width="30" height="30" alt="" aria-hidden="true"></div>
+      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+    </a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
+      <div class="search-results" id="results" hidden></div>
+    </div>
+    <details class="nav-wrap" open>
+      <summary>Menu</summary>
+      <nav class="toc" aria-label="Documentation">
+        <span class="toc-group-label">Start</span>
+        <a href="index.html">Overview</a>
+        <a href="quick-start.html">Quick start</a>
+        <a href="manage-fields.html">Managing fields</a>
+        <span class="toc-group-label">Field types</span>
+        <a href="lists.html">Lists and choices</a>
+        <a href="status-scores.html">Status and scores</a>
+        <a href="numbers-time.html">Numbers and time</a>
+        <a href="text.html">Text and secure text</a>
+        <a href="work-items.html">Work Item Picker</a>
+        <a href="calculated.html">Calculated fields</a>
+        <span class="toc-group-label">Reference</span>
+        <a href="search.html">Search and JQL</a>
+        <a href="limits.html">Limits and behaviour</a>
+        <a href="permissions.html" aria-current="page">Permissions and access</a>
+        <span class="toc-group-label">Help</span>
+        <a href="faq.html">FAQ and support</a>
+        <a href="changelog.html">What&#x27;s new</a>
+        <span class="toc-group-label">Policies</span>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="security.html">Security policy</a>
+      </nav>
+    </details>
+    <div class="meta-card">
+      <div class="meta-row"><span class="meta-label">Platform</span><div class="meta-value">Atlassian Forge · Jira Cloud</div></div>
+      <div class="meta-row"><span class="meta-label">Support</span><div class="meta-value"><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Support portal</a></div></div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <div class="crumb"><a href="index.html">Docs</a> / Reference</div>
+    <h1>Permissions and access</h1>
+    <p class="subtitle">Who can create fields, who can fill them in, and what the app does with its own permissions.</p>
+    <h2 id="who-can-do-what">Who can do what<a class="h-anchor" href="#who-can-do-what" aria-label="Link to this section">#</a></h2>
+    <div class="tablewrap"><table>
+    <tr><th>Action</th><th>Who</th></tr>
+    <tr><td>Create, rename, delete fields; open the app's admin page</td><td>Jira admins</td></tr>
+    <tr><td>Change a field's settings</td><td>Jira admins, in Jira's field configuration</td></tr>
+    <tr><td>Fill in a field</td><td>Anyone who can edit the work item, as with Jira's own fields</td></tr>
+    <tr><td>See or change a Secure Text value</td><td>The people in its access rules, and Jira admins unless that is turned off</td></tr>
+    <tr><td>Add a new option from the work item</td><td>Licensed Jira users, if the field allows it. Never portal customers</td></tr>
+    </table></div>
+
+    <h2 id="what-runs-as-the-person-and-what-runs-as-the-app">What runs as the person and what runs as the app<a class="h-anchor" href="#what-runs-as-the-person-and-what-runs-as-the-app" aria-label="Link to this section">#</a></h2>
+    <p>Everything people do on screen runs with their own Jira permissions: searching for work items to pick, adding and removing links, creating and renaming fields. Nobody can reach a work item through the app that they couldn't open in Jira.</p>
+    <p>A few things run as the app, because Jira calls them without a person:</p>
+    <ul>
+      <li><strong>Calculated fields</strong> read the related work items, their parents, history and boards. A sum or progress therefore counts all related work items, including ones the viewer can't open, the same way Jira's own sums in an epic do. Only the total is shown, not the items.</li>
+      <li><strong>Secure Text</strong> checks the access rules, reads and saves the value, and sets the <em>🔒 Secured</em> marker.</li>
+      <li><strong>Adding an option</strong> from the work item saves the new option into the field's settings.</li>
+    </ul>
+
+    <h2 id="the-app-s-jira-permissions">The app's Jira permissions<a class="h-anchor" href="#the-app-s-jira-permissions" aria-label="Link to this section">#</a></h2>
+    <div class="scope-list">
+      <div class="scope-item"><code>read:jira-work</code><span>read work items, fields, statuses and links for pickers and calculated fields</span></div>
+      <div class="scope-item"><code>write:jira-work</code><span>add and remove work item links for the Work Item Picker, set the Secure Text marker</span></div>
+      <div class="scope-item"><code>read:jira-user</code><span>show people's names and pick people for Secure Text access rules</span></div>
+      <div class="scope-item"><code>manage:jira-configuration</code><span>read field settings for work items, save new options, create and manage the app's fields</span></div>
+      <div class="scope-item"><code>read:board-scope:jira-software</code>, <code>read:sprint:jira-software</code>, <code>read:project:jira</code>, <code>read:issue-details:jira</code>, <code>read:jql:jira</code><span>find the boards that show a work item</span></div>
+      <div class="scope-item"><code>storage:app</code><span>keep Secure Text values in the app's own storage</span></div>
+    </div>
+    <div class="pagenav"><a class="prev" href="limits.html"><small>Previous</small>Limits and behaviour</a><a class="next" href="faq.html"><small>Next</small>FAQ and support</a></div>
+    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>.</div>
+  </main>
+
+  <nav class="toc-right" aria-label="On this page">
+    <p>On this page</p>
+    <a href="#who-can-do-what">Who can do what</a>
+    <a href="#what-runs-as-the-person-and-what-runs-as-the-app">What runs as the person and what runs as the app</a>
+    <a href="#the-app-s-jira-permissions">The app's Jira permissions</a>
+  </nav>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

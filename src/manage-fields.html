@@ -1,0 +1,23 @@
+<!--meta {"title": "Managing fields", "desc": "The app's admin page lists every field it provides, with its type, screens, contexts and how many work items use it."} -->
+<h2>The field list</h2>
+<p>Open <strong>Jira settings → Apps → Smart Custom Fields</strong>. The table shows each field the app provides:</p>
+<ul>
+  <li><strong>Name</strong> and <strong>Type</strong>, with the type's icon. Calculated fields carry a <em>Calculated</em> label.</li>
+  <li><strong>Screens &amp; contexts</strong>: where the field is shown and which spaces and work types it applies to.</li>
+  <li><strong>Usage</strong>: how many work items have a value in the field.</li>
+</ul>
+<p>Search by name or type, or filter by category.</p>
+
+<h2>Actions</h2>
+<ul>
+  <li><strong>Settings</strong> opens Jira's field configuration, where you set up each context.</li>
+  <li><strong>Screens</strong> opens the screen picker for the field.</li>
+  <li><strong>Rename</strong> changes the field's name. Its values and JQL by field ID stay the same.</li>
+  <li><strong>Delete</strong> moves the field to Jira's trash. Jira keeps it there for 60 days, and you can restore it with its values from <strong>Settings → Work items → Custom fields</strong>.</li>
+</ul>
+
+<h2>Contexts</h2>
+<p>A Jira field context decides which spaces and work types a field applies to. Each context has its own settings, so the same <em>Product</em> field can offer one table of products in one space and another table elsewhere.</p>
+
+<h2>Who can use the page</h2>
+<p>Only Jira admins can open it. Other people see a note asking them to contact their admin.</p>

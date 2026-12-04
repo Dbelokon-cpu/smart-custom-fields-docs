@@ -1,0 +1,26 @@
+<!--meta {"title": "FAQ and support", "desc": "Answers to common questions, and how to reach us."} -->
+<dl class="faq">
+  <dt>Do the fields work in team-managed spaces?</dt>
+  <dd>No. Jira lets apps add custom field types to company-managed spaces only. See <a href="limits.html#team-managed-spaces">Limits</a>.</dd>
+
+  <dt>I added a field but don't see it on the work item.</dt>
+  <dd>Check that it is on the screen of that space and work type (the <strong>Screens</strong> link on the app's admin page), and that its context covers the space. Jira may also keep empty fields in a collapsed section of the issue view, such as <em>More fields</em>.</dd>
+
+  <dt>The work item says "This field isn't set up yet."</dt>
+  <dd>The field needs settings before it can show anything, for example options for a Multi-level Select or a status for Status Change Info. Follow the <strong>Set it up</strong> link, or ask a Jira admin.</dd>
+
+  <dt>Why doesn't a sum change straight away in search results?</dt>
+  <dd>Calculated fields are worked out when the work item is shown, and search uses the last worked-out value. Open the work item to refresh it. See <a href="limits.html#calculated-fields">Limits</a>.</dd>
+
+  <dt>Can I search by a Secure Text value?</dt>
+  <dd>No. The value is not stored in Jira, so search, exports and the REST API never see it. That keeps it hidden from people without access.</dd>
+
+  <dt>Can I use the fields on the customer portal?</dt>
+  <dd>Yes. Add them to the request type, as with any field. Customers can't add new options to colored lists.</dd>
+
+  <dt>What happens to my data if I uninstall the app?</dt>
+  <dd>The fields and their values stay in Jira, but they can no longer be shown or edited. Secure Text values live in the app's storage, which Atlassian removes after uninstall under its own retention policy. Copy anything you need first.</dd>
+</dl>
+
+<h2 id="support">Support</h2>
+<p>Ask a question, report a problem or suggest an improvement on the <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>. The <strong>Support</strong> and <strong>Suggest an improvement</strong> links at the bottom of the app's admin page lead there too.</p>

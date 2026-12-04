@@ -1,0 +1,30 @@
+<!--meta {"title": "Search and JQL", "desc": "How each field type is stored in Jira and how to find work items by it in JQL, filters and dashboards."} -->
+<p>Every field except Secure Text stores its value in Jira, so it works in JQL, filters, dashboards, exports and the REST API like any other custom field. Use the field's name in quotes, or its ID such as <code>cf[10123]</code>.</p>
+
+<h2>Simple values</h2>
+<div class="tablewrap"><table>
+<tr><th>Field type</th><th>Stored as</th><th>Example</th></tr>
+<tr><td>Colored Select, Emoji, Country, Time Zone, Validated Text</td><td>Text</td><td><code>Country = Germany</code></td></tr>
+<tr><td>Colored Labels, Work Item Picker</td><td>List of text values</td><td><code>"Customer request" = SUP-42</code></td></tr>
+<tr><td>Traffic Light</td><td><code>red</code>, <code>amber</code> or <code>green</code></td><td><code>Health = red</code></td></tr>
+<tr><td>Yes/No Toggle</td><td><code>yes</code> or <code>no</code></td><td><code>Billable = yes</code></td></tr>
+<tr><td>Progress Bar, Child Items Progress</td><td>Number, 0 to 100</td><td><code>Progress &lt; 50</code></td></tr>
+<tr><td>Number with Unit, Star Rating, Sum of Child Items</td><td>Number</td><td><code>Rating &gt;= 4</code></td></tr>
+<tr><td>Duration</td><td>Number of minutes</td><td><code>Effort &gt; 480</code> (more than 8 hours)</td></tr>
+<tr><td>Countdown</td><td>Date and time</td><td><code>Deadline &lt; 7d</code></td></tr>
+<tr><td>Parent Field Value, Boards, QR Code, Message</td><td>Text</td><td><code>"Parent customer" ~ "Acme"</code></td></tr>
+</table></div>
+
+<h2>Fields with parts</h2>
+<p>Some types store several parts. Search a part by adding its name after the field name, inside the quotes.</p>
+<div class="tablewrap"><table>
+<tr><th>Field type</th><th>Parts</th><th>Example</th></tr>
+<tr><td>Min/Max Range</td><td><code>Min</code>, <code>Max</code></td><td><code>"Estimate.Max" &lt;= 5</code></td></tr>
+<tr><td>Multi-level Select</td><td><code>Path</code> (the full path as text), <code>Level</code> (any single level)</td><td><code>"Location.Level" = Paris</code></td></tr>
+<tr><td>Table Select</td><td><code>Row</code> (the identifying column)</td><td><code>"Product.Row" = P-200</code></td></tr>
+<tr><td>Priority Matrix</td><td><code>Impact</code>, <code>Urgency</code>, <code>Score</code></td><td><code>"Priority matrix.Score" = 1</code></td></tr>
+<tr><td>Status Change Info</td><td><code>User</code>, <code>Date</code></td><td><code>"Approved by.User" = currentUser()</code><br><code>"Approved by.Date" &gt;= -30d</code></td></tr>
+</table></div>
+
+<h2>Secure Text</h2>
+<p>Secure Text values can't be searched. That is the point of the field: the value is not in Jira at all. See <a href="text.html#secure-text">Secure Text</a>.</p>

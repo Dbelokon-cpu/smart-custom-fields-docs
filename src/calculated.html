@@ -1,0 +1,38 @@
+<!--meta {"title": "Calculated fields", "desc": "Fields that fill themselves in: sums and progress of child work items, a value from the parent, who moved a work item to a status, its boards, a QR code and a message."} -->
+<p>Calculated fields can't be edited by hand. Jira asks the app for their value when the work item is shown, and search uses the value from the last time it was worked out. They don't appear in the Create dialog.</p>
+
+<h2>Sum of Child Items</h2>
+<p>Adds up a number field, such as story points or cost, across related work items.</p>
+<ul>
+  <li><strong>Work items to use</strong>: all child work items, subtasks only, linked work items (optionally of one link type), or work items found by JQL. In the JQL, <code>{key}</code> is replaced with the key of the work item, for example <code>"Epic Link" = {key} OR parent = {key}</code>.</li>
+  <li><strong>Calculation</strong>: sum, average, minimum, maximum, or count of work items.</li>
+  <li><strong>Number field</strong>: for example Story point estimate, or a <a href="numbers-time.html#number-with-unit">Number with Unit</a> field.</li>
+  <li><strong>Unit</strong> (optional): shown after the number, for example pts, h or $.</li>
+</ul>
+
+<h2>Child Items Progress</h2>
+<p>Shows the share of related work items that are done, as a bar. It works for epics too.</p>
+<ul>
+  <li><strong>Work items to use</strong>: the same choices as for Sum of Child Items.</li>
+  <li><strong>Measure progress by</strong>: the number of work items done, or a number field such as story points. With a number field, progress is the share of that number in work items that are done.</li>
+</ul>
+<p>A work item counts as done when its status is in Jira's <em>Done</em> category.</p>
+
+<h2>Parent Field Value</h2>
+<p>Shows a field's value from the parent work item, so subtasks and stories can see the customer, the release or the budget code of their parent without copying it.</p>
+
+<h2>Status Change Info</h2>
+<p>Shows who moved the work item to a chosen status and when, such as who approved or closed it.</p>
+<ul>
+  <li><strong>Status</strong>.</li>
+  <li><strong>If it happened more than once, show</strong>: the last time or the first time.</li>
+</ul>
+
+<h2>Boards</h2>
+<p>Lists the boards that show this work item, with links to open them.</p>
+
+<h2>QR Code</h2>
+<p>A QR code for the work item's link, its key, or your own text, ready to print or scan. In your own text, <code>{key}</code> is replaced with the work item key. Choose the size in pixels. <strong>Open as image</strong> opens a large copy you can save or print.</p>
+
+<h2>Message</h2>
+<p>A note or instruction on the work item, such as how to fill it in. Choose an info, success, warning or error style, an optional title and the text.</p>

@@ -1,0 +1,36 @@
+# Smart Custom Fields for Jira by Vudia
+
+> Adds 26 custom field types to Jira that it doesn't have on its own: colored lists, cascading lists with any number of levels, table pickers, secure fields, countdowns, sums and progress of child work items, and more.
+
+Smart Custom Fields for Jira by Vudia is a Jira Cloud app by Vudia, built on Atlassian Forge.
+Support: https://vudia.atlassian.net/servicedesk/customer/portals
+
+## Start
+
+- [Quick start](https://fields.vudia.site/quick-start.html): Create your first field, put it on a screen and set it up. It takes about five minutes and needs a Jira admin.
+- [Managing fields](https://fields.vudia.site/manage-fields.html): The app's admin page lists every field it provides, with its type, screens, contexts and how many work items use it.
+
+## Field types
+
+- [Lists and choices](https://fields.vudia.site/lists.html): Field types for picking from a list: Colored Select, Colored Labels, Multi-level Select, Table Select, Country, Time Zone and Emoji.
+- [Status and scores](https://fields.vudia.site/status-scores.html): Field types that show a state or a score at a glance: Traffic Light, Progress Bar, Star Rating, Yes/No Toggle and Priority Matrix.
+- [Numbers and time](https://fields.vudia.site/numbers-time.html): Field types for amounts, ranges, durations and deadlines: Min/Max Range, Number with Unit, Duration and Countdown.
+- [Text and secure text](https://fields.vudia.site/text.html): Validated Text checks a value against a format before it is saved. Secure Text keeps a value that only chosen people can see or change.
+- [Work Item Picker](https://fields.vudia.site/work-items.html): Lets people pick one or more work items, limited by a JQL filter, and can keep Jira links in step with the picked items.
+- [Calculated fields](https://fields.vudia.site/calculated.html): Fields that fill themselves in: sums and progress of child work items, a value from the parent, who moved a work item to a status, its boards, a QR code and a message.
+
+## Reference
+
+- [Search and JQL](https://fields.vudia.site/search.html): How each field type is stored in Jira and how to find work items by it in JQL, filters and dashboards.
+- [Limits and behaviour](https://fields.vudia.site/limits.html): What the fields can't do, and the behaviour that follows from how Jira runs app fields.
+- [Permissions and access](https://fields.vudia.site/permissions.html): Who can create fields, who can fill them in, and what the app does with its own permissions.
+
+## Help
+
+- [FAQ and support](https://fields.vudia.site/faq.html): Answers to common questions, and how to reach us.
+- [What's new](https://fields.vudia.site/changelog.html): Changes to Smart Custom Fields, newest first.
+
+## Policies
+
+- [Privacy policy](https://fields.vudia.site/privacy.html): What Smart Custom Fields reads from Jira, what it writes, what it stores, and what it never touches.
+- [Security policy](https://fields.vudia.site/security.html): How the app is built, what it can access, and how we handle a security report. Written for the technical reviewer.

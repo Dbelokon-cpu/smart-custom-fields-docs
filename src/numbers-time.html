@@ -1,0 +1,23 @@
+<!--meta {"title": "Numbers and time", "desc": "Field types for amounts, ranges, durations and deadlines: Min/Max Range, Number with Unit, Duration and Countdown."} -->
+<h2>Min/Max Range</h2>
+<p>A range between two numbers, such as an estimate of 3 to 5 days or a budget of 1,000 to 2,000. Optionally add a unit. You can search the lower and the upper end separately.</p>
+
+<h2>Number with Unit</h2>
+<p>A number shown with its unit of measure, such as kg, h, km or pts.</p>
+<ul>
+  <li><strong>Unit</strong>, and whether it is shown before the number, as in $ 120, or after it, as in 12.5 h.</li>
+  <li><strong>Decimal places</strong>.</li>
+</ul>
+<p>The value is a plain number, so you can search and sort by it, and <a href="calculated.html#sum-of-child-items">Sum of Child Items</a> can add it up.</p>
+
+<h2>Duration</h2>
+<p>A length of time that people type as <code>2d 4h 30m</code>, <code>1.5h</code> or <code>90</code> (minutes). It is kept in minutes, so you can search and add it up.</p>
+<ul><li><strong>Hours in a working day</strong>: used when people type days. 8 by default.</li></ul>
+
+<h2>Countdown</h2>
+<p>Shows how much time is left until a deadline. It turns amber as the deadline gets close and red once it has passed.</p>
+<ul>
+  <li><strong>Count down to</strong>: pick another date field, such as Due date, or leave it empty to let people enter the deadline in this field.</li>
+  <li><strong>Count working days only</strong>: skips Saturdays and Sundays.</li>
+  <li><strong>Turn amber this many hours before the deadline</strong>: 48 by default.</li>
+</ul>

@@ -1,0 +1,81 @@
+<!--meta {"title": "Security policy", "desc": "How the app is built, what it can access, and how we handle a security report. Written for the technical reviewer."} -->
+<section id="architecture">
+  <h2>Architecture and hosting</h2>
+  <p>Smart Custom Fields is built on Atlassian Forge with UI Kit, so its interface is drawn by the platform itself, not by code we serve. It has no servers, databases or infrastructure of its own, and its manifest declares no permission to reach anything other than Atlassian's own APIs.</p>
+  <p>TLS, encryption at rest, DDoS protection, physical security and patching of the platform are Atlassian's responsibility, covered by Atlassian's SOC 2 Type II and ISO 27001 certifications.</p>
+</section>
+
+<section id="data">
+  <h2>Data we handle</h2>
+  <p>Field values are stored by Jira. The app's own storage holds only Secure Text values. Full detail is in the <a href="privacy.html">privacy policy</a>.</p>
+</section>
+
+<section id="auth">
+  <h2>Authentication and access control</h2>
+  <p>There is no separate login. Every screen runs as the signed-in Jira user, through their Jira session. We never collect, send or store Atlassian passwords or API tokens.</p>
+  <p>Actions people take on screen (picking work items, adding links, creating and managing fields) run with that person's own Jira permissions. The app acts as itself only where Jira calls it without a person: working out calculated fields, checking and serving Secure Text, and saving a new option. The full list of permissions and what each is for is on <a href="permissions.html">Permissions and access</a>.</p>
+</section>
+
+<section id="secure-text">
+  <h2>Secure Text</h2>
+  <ul>
+    <li>The value never enters Jira. The field is read-only to Jira, so it can't be set through the Create dialog, bulk edit or the REST API, where the value would be stored in plain text.</li>
+    <li>Access rules are loaded on the server from the field's settings in Jira. Nothing the browser sends is trusted.</li>
+    <li>Every read and every save checks the rules for the current account, with group and project role membership looked up at that moment.</li>
+    <li>Values are kept in Forge storage, which is encrypted at rest and scoped to your site.</li>
+  </ul>
+</section>
+
+<section id="practices">
+  <h2>Internal security practices</h2>
+  <ul>
+    <li>Multi-factor authentication is on for the Atlassian developer account that publishes the app.</li>
+    <li>Source code is kept in a private repository.</li>
+    <li>Credentials are kept in a password manager and not shared or reused across services.</li>
+    <li>Every release passes automated tests and the Forge linter before it ships.</li>
+  </ul>
+</section>
+
+<section id="vulnerabilities">
+  <h2>Vulnerability management</h2>
+  <p>Development follows OWASP Top 10 guidance. Reports are handled directly, see the contacts below, within the Marketplace's timelines: 10 days for Critical and 28 days for High severity.</p>
+</section>
+
+<section id="incident">
+  <h2>Incident response</h2>
+  <ol class="steps">
+    <li>Investigate the report and confirm what is affected.</li>
+    <li>Notify Atlassian within 24 hours through a priority support ticket if the platform is involved.</li>
+    <li>Contain the issue and ship a fix.</li>
+    <li>Notify affected customers directly if any of their data was involved.</li>
+    <li>Review what happened and record what changes as a result.</li>
+  </ol>
+  <div class="tablewrap">
+    <table>
+      <tr><th>Purpose</th><th>Contact</th></tr>
+      <tr><td>Security report</td><td><a href="mailto:security@vudia.site">security@vudia.site</a></td></tr>
+      <tr><td>General support</td><td><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a></td></tr>
+      <tr><td>Privacy questions</td><td>See the <a href="privacy.html">privacy policy</a></td></tr>
+    </table>
+  </div>
+</section>
+
+<section id="continuity">
+  <h2>Business continuity</h2>
+  <p>The app has no infrastructure of its own, so its availability follows Atlassian Forge's own uptime. There is no separate server, database or backup to fail.</p>
+</section>
+
+<section id="third-party">
+  <h2>Third-party risk</h2>
+  <p>Atlassian is the only third party involved. The app uses no analytics, no subprocessors and no external APIs.</p>
+</section>
+
+<section id="compliance">
+  <h2>Compliance</h2>
+  <p>We hold no independent security certifications at this time. The app relies on the controls of Atlassian's certified platform and is built to meet the Atlassian Marketplace's security requirements for cloud apps.</p>
+</section>
+
+<section id="review">
+  <h2>Policy review</h2>
+  <p>This policy is reviewed at least once a year, and sooner if the app's design or data handling changes.</p>
+</section>

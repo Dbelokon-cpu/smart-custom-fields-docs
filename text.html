@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Text and secure text · Smart Custom Fields documentation</title>
+<meta name="description" content="Validated Text checks a value against a format before it is saved. Secure Text keeps a value that only chosen people can see or change.">
+<link rel="canonical" href="https://fields.vudia.site/text.html">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-HLG2699H0J"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-HLG2699H0J');
+</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=IBM+Plex+Mono:wght@400;500;600&display=swap">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/icon-144.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<div class="shell">
+  <aside class="side">
+    <a class="brand" href="index.html">
+      <div class="brand-mark"><img src="assets/icon.svg" width="30" height="30" alt="" aria-hidden="true"></div>
+      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+    </a>
+    <div class="search">
+      <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
+      <div class="search-results" id="results" hidden></div>
+    </div>
+    <details class="nav-wrap" open>
+      <summary>Menu</summary>
+      <nav class="toc" aria-label="Documentation">
+        <span class="toc-group-label">Start</span>
+        <a href="index.html">Overview</a>
+        <a href="quick-start.html">Quick start</a>
+        <a href="manage-fields.html">Managing fields</a>
+        <span class="toc-group-label">Field types</span>
+        <a href="lists.html">Lists and choices</a>
+        <a href="status-scores.html">Status and scores</a>
+        <a href="numbers-time.html">Numbers and time</a>
+        <a href="text.html" aria-current="page">Text and secure text</a>
+        <a href="work-items.html">Work Item Picker</a>
+        <a href="calculated.html">Calculated fields</a>
+        <span class="toc-group-label">Reference</span>
+        <a href="search.html">Search and JQL</a>
+        <a href="limits.html">Limits and behaviour</a>
+        <a href="permissions.html">Permissions and access</a>
+        <span class="toc-group-label">Help</span>
+        <a href="faq.html">FAQ and support</a>
+        <a href="changelog.html">What&#x27;s new</a>
+        <span class="toc-group-label">Policies</span>
+        <a href="privacy.html">Privacy policy</a>
+        <a href="security.html">Security policy</a>
+      </nav>
+    </details>
+    <div class="meta-card">
+      <div class="meta-row"><span class="meta-label">Platform</span><div class="meta-value">Atlassian Forge · Jira Cloud</div></div>
+      <div class="meta-row"><span class="meta-label">Support</span><div class="meta-value"><a href="https://vudia.atlassian.net/servicedesk/customer/portals">Support portal</a></div></div>
+    </div>
+  </aside>
+
+  <main id="content">
+    <div class="crumb"><a href="index.html">Docs</a> / Field types</div>
+    <h1>Text and secure text</h1>
+    <p class="subtitle">Validated Text checks a value against a format before it is saved. Secure Text keeps a value that only chosen people can see or change.</p>
+    <h2 id="validated-text">Validated Text<a class="h-anchor" href="#validated-text" aria-label="Link to this section">#</a></h2>
+    <p>Text that must match a format before Jira saves it. If it doesn't match, the person sees your error message and can fix the value.</p>
+    <ul>
+      <li><strong>Format</strong>: email address, phone number, web address, digits only, IP address, or a custom pattern.</li>
+      <li><strong>Pattern (regular expression)</strong>, for a custom format. For example <code>^[A-Z]{2}-\d{4}$</code> accepts codes like AB-1234.</li>
+      <li><strong>Error message</strong>: what people see when the value doesn't match.</li>
+    </ul>
+
+    <h2 id="secure-text">Secure Text<a class="h-anchor" href="#secure-text" aria-label="Link to this section">#</a></h2>
+    <p>A text, number or date that only chosen people can see or change, such as a salary band, a contract value or an access code.</p>
+    <p>The value is kept in the app's own storage, not in Jira. Jira holds only the marker <em>🔒 Secured</em>, so the value never shows in search, filters, exports, the REST API or notifications. People without access see only a lock.</p>
+    <h3 id="settings">Settings<a class="h-anchor" href="#settings" aria-label="Link to this section">#</a></h3>
+    <ul>
+      <li><strong>Kind of value</strong>: text, number or date.</li>
+      <li><strong>Who can see it</strong>: any mix of groups, project roles in the work item's space, named people, the reporter and the assignee. Leave everything empty to let anyone who can open the work item see it.</li>
+      <li><strong>Who can change it</strong>: the same choices. Leave everything empty to use the same people as above.</li>
+      <li><strong>Jira admins can always see and change it</strong>: on by default.</li>
+    </ul>
+    <h3 id="filling-it-in">Filling it in<a class="h-anchor" href="#filling-it-in" aria-label="Link to this section">#</a></h3>
+    <p>People with access click <strong>Add</strong> or <strong>Edit</strong> in the field on the work item. The field can't be filled in from the Create dialog or through the REST API, because anything sent there would pass through Jira and be stored in plain text.</p>
+    <p>Access is checked on the server every time the value is read or saved, using the settings stored in Jira, not anything the browser sends.</p>
+    <div class="pagenav"><a class="prev" href="numbers-time.html"><small>Previous</small>Numbers and time</a><a class="next" href="work-items.html"><small>Next</small>Work Item Picker</a></div>
+    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="https://vudia.atlassian.net/servicedesk/customer/portals">Vudia support portal</a>.</div>
+  </main>
+
+  <nav class="toc-right" aria-label="On this page">
+    <p>On this page</p>
+    <a href="#validated-text">Validated Text</a>
+    <a href="#secure-text">Secure Text</a>
+  </nav>
+</div>
+<script src="assets/site.js"></script>
+</body>
+</html>

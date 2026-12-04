@@ -1,0 +1,26 @@
+<!--meta {"title": "Limits and behaviour", "desc": "What the fields can't do, and the behaviour that follows from how Jira runs app fields."} -->
+<h2 id="team-managed-spaces">Team-managed spaces</h2>
+<p>The fields work in company-managed spaces only. Jira does not let apps add custom field types to team-managed spaces. This applies to every app that adds field types, not only this one.</p>
+
+<h2>Calculated fields</h2>
+<ul>
+  <li>Jira asks the app for the value when the work item is shown. Search, filters and exports use the value from the last time it was worked out, so a sum can lag behind until the work item is opened again.</li>
+  <li>They look at up to 1,000 related work items at a time.</li>
+  <li>They can't be edited by hand and don't appear in the Create dialog.</li>
+</ul>
+
+<h2>Secure Text</h2>
+<ul>
+  <li>The value is filled in on the work item, not in the Create dialog or through the REST API.</li>
+  <li>It can't be searched, exported or shown in a list of work items. Those places show the marker <em>🔒 Secured</em>.</li>
+  <li>Project roles in its access rules use the roles of the work item's space.</li>
+</ul>
+
+<h2>Customer portal</h2>
+<p>Editable fields can be shown and filled in on a Jira Service Management portal. Customers can't add new options to a Colored Select or Colored Labels field there, even when that is allowed for agents.</p>
+
+<h2>Work Item Picker links</h2>
+<p>Links are added and removed as people pick items on the work item. Items picked in the Create dialog or through the REST API get their links the first time the new work item is opened.</p>
+
+<h2>Without an active subscription</h2>
+<p>If the site's subscription ends, values stay in Jira and remain searchable, but the fields can't be edited or set up, calculated fields keep their last values, and the admin page shows a note. Everything works again as soon as the subscription is active.</p>
