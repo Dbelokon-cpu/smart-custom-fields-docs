@@ -1,4 +1,9 @@
 (function () {
+  // Always serve the custom domain over https.
+  if (location.protocol === 'http:' && location.hostname === 'fields.vudia.site') {
+    location.replace('https://' + location.host + location.pathname + location.search + location.hash);
+    return;
+  }
   var root = (document.currentScript && document.currentScript.src) ? document.currentScript.src.replace(/assets\/site\.js.*$/, '') : '/';
 
 
