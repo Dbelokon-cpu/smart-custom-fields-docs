@@ -18,7 +18,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "src"
 
-SITE = "Smart Custom Fields"
+SITE = "Custom Fields+"
 # Public address of the site (from the CNAME file) and the app's Marketplace
 # listing. Used for canonical links, sitemap.xml, robots.txt, llms.txt and the
 # structured data on the overview page, so search engines and AI assistants
@@ -27,7 +27,7 @@ SITE = "Smart Custom Fields"
 _cname = ROOT / "CNAME"
 BASE_URL = "https://" + (_cname.read_text(encoding="utf-8").strip() if _cname.exists() else "fields.vudia.site") + "/"
 LISTING_URL = ''  # set once the Marketplace listing is live
-APP_FULL_NAME = 'Smart Custom Fields for Jira by Vudia'
+APP_FULL_NAME = 'Custom Fields+ for Jira by Vudia'
 SUPPORT_URL = 'https://vudia.atlassian.net/servicedesk/customer/portals'
 
 NAV = [
@@ -73,7 +73,7 @@ gtag('config', 'G-HLG2699H0J');
   <aside class="side">
     <a class="brand" href="index.html">
       <div class="brand-mark">{logo}</div>
-      <div><div class="brand-name">SMART CUSTOM FIELDS</div><div class="brand-sub">Documentation · by Vudia</div></div>
+      <div><div class="brand-name">CUSTOM FIELDS+</div><div class="brand-sub">Documentation · by Vudia</div></div>
     </a>
     <div class="search">
       <input id="q" type="search" placeholder="Search the docs" aria-label="Search the documentation" autocomplete="off">
@@ -97,7 +97,7 @@ gtag('config', 'G-HLG2699H0J');
     <p class="subtitle">{desc}</p>
 {body}
 {pagenav}
-    <div class="colophon">Smart Custom Fields runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="{support}">Vudia support portal</a>.</div>
+    <div class="colophon">Custom Fields+ runs entirely on Atlassian's infrastructure. Questions or corrections: <a href="{support}">Vudia support portal</a>.</div>
   </main>
 
   <nav class="toc-right" aria-label="On this page">

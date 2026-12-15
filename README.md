@@ -1,6 +1,6 @@
-# Smart Custom Fields — Documentation
+# Custom Fields+ — Documentation
 
-Public documentation, privacy policy and security policy for the Smart Custom Fields Jira app by Vudia. The app's source lives in a separate, private repository; this one holds only the user-facing docs.
+Public documentation, privacy policy and security policy for the Custom Fields+ Jira app by Vudia. The app's source lives in a separate, private repository; this one holds only the user-facing docs.
 
 Live at https://fields.vudia.site/ (the `CNAME` file and a CNAME record `fields` → `dbelokon-cpu.github.io` in Cloudflare, DNS only).
 

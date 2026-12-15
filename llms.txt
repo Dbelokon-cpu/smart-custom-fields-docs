@@ -1,8 +1,8 @@
-# Smart Custom Fields for Jira by Vudia
+# Custom Fields+ for Jira by Vudia
 
 > Adds 26 custom field types to Jira that it doesn't have on its own: colored lists, cascading lists with any number of levels, table pickers, secure fields, countdowns, sums and progress of child work items, and more.
 
-Smart Custom Fields for Jira by Vudia is a Jira Cloud app by Vudia, built on Atlassian Forge.
+Custom Fields+ for Jira by Vudia is a Jira Cloud app by Vudia, built on Atlassian Forge.
 Support: https://vudia.atlassian.net/servicedesk/customer/portals
 
 ## Start
@@ -28,9 +28,9 @@ Support: https://vudia.atlassian.net/servicedesk/customer/portals
 ## Help
 
 - [FAQ and support](https://fields.vudia.site/faq.html): Answers to common questions, and how to reach us.
-- [What's new](https://fields.vudia.site/changelog.html): Changes to Smart Custom Fields, newest first.
+- [What's new](https://fields.vudia.site/changelog.html): Changes to Custom Fields+, newest first.
 
 ## Policies
 
-- [Privacy policy](https://fields.vudia.site/privacy.html): What Smart Custom Fields reads from Jira, what it writes, what it stores, and what it never touches.
+- [Privacy policy](https://fields.vudia.site/privacy.html): What Custom Fields+ reads from Jira, what it writes, what it stores, and what it never touches.
 - [Security policy](https://fields.vudia.site/security.html): How the app is built, what it can access, and how we handle a security report. Written for the technical reviewer.
