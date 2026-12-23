@@ -27,7 +27,7 @@ SITE = "Custom Fields+"
 _cname = ROOT / "CNAME"
 BASE_URL = "https://" + (_cname.read_text(encoding="utf-8").strip() if _cname.exists() else "fields.vudia.site") + "/"
 LISTING_URL = ''  # set once the Marketplace listing is live
-APP_FULL_NAME = 'Custom Fields+ for Jira by Vudia'
+APP_FULL_NAME = 'Custom Fields+'
 SUPPORT_URL = 'https://vudia.atlassian.net/servicedesk/customer/portals'
 
 NAV = [

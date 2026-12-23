@@ -1,8 +1,8 @@
-# Custom Fields+ for Jira by Vudia
+# Custom Fields+
 
 > Adds 26 custom field types to Jira that it doesn't have on its own: colored lists, cascading lists with any number of levels, table pickers, secure fields, countdowns, sums and progress of child work items, and more.
 
-Custom Fields+ for Jira by Vudia is a Jira Cloud app by Vudia, built on Atlassian Forge.
+Custom Fields+ is a Jira Cloud app by Vudia, built on Atlassian Forge.
 Support: https://vudia.atlassian.net/servicedesk/customer/portals
 
 ## Start
